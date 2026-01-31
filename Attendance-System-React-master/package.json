@@ -1,0 +1,13 @@
+{
+  "name": "attendance-system-frontend",
+  "version": "1.0.0",
+  "description": "Modern React-based Attendance System Dashboard",
+  "scripts": {
+    "start": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "test": "cd client && npm test",
+    "install:client": "cd client && npm install"
+  },
+  "author": "Aayan",
+  "license": "MIT"
+}
